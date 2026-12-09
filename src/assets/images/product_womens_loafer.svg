@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F4F5"/>
+  <ellipse cx="204" cy="292" rx="134" ry="18" fill="#18181B" fill-opacity="0.09"/>
+  <!-- Sole & Low Heel -->
+  <path d="M70 264H132L144 272H328C336 272 340 280 332 284H142L126 278H68C64 278 64 264 70 264Z" fill="#18181B"/>
+  <rect x="68" y="262" width="58" height="18" rx="3" fill="#27272A"/>
+  <!-- Loafer Leather Body (Warm Ivory / Bone Suede) -->
+  <path d="M72 262L78 192C86 196 106 206 128 206C150 206 168 182 184 166C204 168 232 188 266 212C298 228 334 236 336 254C338 266 326 272 308 272H72V262Z" fill="#E7E0D6" stroke="#C8BBAE" stroke-width="2.5"/>
+  <!-- Apron Stitching -->
+  <path d="M188 188C214 198 256 216 300 242" stroke="#A69787" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <!-- Classic Metal Bit Detail -->
+  <rect x="176" y="180" width="46" height="16" rx="6" fill="#D4D4D8" stroke="#71717A" stroke-width="2"/>
+  <circle cx="186" cy="188" r="5" fill="#F4F4F5" stroke="#52525B" stroke-width="2"/>
+  <circle cx="212" cy="188" r="5" fill="#F4F4F5" stroke="#52525B" stroke-width="2"/>
+  <!-- Inner lining -->
+  <path d="M84 196C106 210 144 212 174 178" stroke="#573B2C" stroke-width="4" stroke-linecap="round"/>
+</svg>

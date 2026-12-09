@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F4F5"/>
+  <ellipse cx="200" cy="316" rx="126" ry="18" fill="#18181B" fill-opacity="0.08"/>
+  <!-- Outer coiled leather belt strap -->
+  <path d="M98 206C98 144 144 106 206 106C268 106 312 146 312 204C312 262 266 298 204 298C152 298 112 270 100 226" stroke="#18181B" stroke-width="28" stroke-linecap="round"/>
+  <path d="M98 206C98 144 144 106 206 106C268 106 312 146 312 204C312 262 266 298 204 298C152 298 112 270 100 226" stroke="#3F3F46" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <!-- Inner brown/espresso reverse side hint -->
+  <path d="M126 206C126 158 160 132 206 132C252 132 284 160 284 204C284 248 250 272 204 272C168 272 138 252 130 222" stroke="#573B2C" stroke-width="14" stroke-linecap="round"/>
+  <!-- Brushed steel buckle -->
+  <rect x="64" y="178" width="54" height="48" rx="9" fill="#E4E4E7" stroke="#27272A" stroke-width="4"/>
+  <rect x="74" y="188" width="34" height="28" rx="5" fill="#F4F4F5" stroke="#52525B" stroke-width="2.5"/>
+  <path d="M64 202H94" stroke="#27272A" stroke-width="4" stroke-linecap="round"/>
+  <!-- Belt keeper loop -->
+  <rect x="118" y="182" width="14" height="40" rx="3" fill="#27272A"/>
+  <!-- Belt holes -->
+  <circle cx="242" cy="112" r="3" fill="#E4E4E7"/>
+  <circle cx="262" cy="120" r="3" fill="#E4E4E7"/>
+  <circle cx="279" cy="133" r="3" fill="#E4E4E7"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F4F5"/>
+  <ellipse cx="204" cy="316" rx="128" ry="16" fill="#18181B" fill-opacity="0.1"/>
+  <!-- Pull Tab -->
+  <path d="M118 112V92C118 86 128 86 128 92V112" stroke="#18181B" stroke-width="6" stroke-linecap="round"/>
+  <!-- Boot Upper -->
+  <path d="M108 114H202C206 148 214 196 234 218C268 232 316 244 322 266C325 278 312 288 292 288H102V132C102 120 104 114 108 114Z" fill="#27272A" stroke="#18181B" stroke-width="3"/>
+  <!-- Elastic Chelsea Side Gusset -->
+  <path d="M134 128H176C180 162 178 198 168 220C152 224 136 220 128 206C124 182 128 152 134 128Z" fill="#3F3F46" stroke="#18181B" stroke-width="2"/>
+  <path d="M144 134V214M154 134V216M164 134V214" stroke="#52525B" stroke-width="1.5"/>
+  <!-- Heavy Lug Sole & Heel -->
+  <path d="M98 286H322C326 286 326 300 318 302H186L170 296H156V304H98V286Z" fill="#111113"/>
+  <path d="M106 304H116M126 304H136M146 304H154M204 302H216M230 302H242M256 302H268M282 302H294" stroke="#3F3F46" stroke-width="4" stroke-linecap="round"/>
+  <!-- Welt Stitch -->
+  <path d="M104 282H316" stroke="#71717A" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

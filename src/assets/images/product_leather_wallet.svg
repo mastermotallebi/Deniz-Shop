@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F4F5"/>
+  <ellipse cx="200" cy="306" rx="124" ry="16" fill="#18181B" fill-opacity="0.09"/>
+  <!-- Back Cardholder Layer -->
+  <rect x="110" y="114" width="194" height="148" rx="18" fill="#3F3F46" stroke="#18181B" stroke-width="3"/>
+  <!-- Front Leather Bifold Wallet -->
+  <rect x="86" y="138" width="212" height="146" rx="18" fill="#18181B" stroke="#27272A" stroke-width="3"/>
+  <!-- Decorative Seam -->
+  <rect x="98" y="150" width="188" height="122" rx="12" stroke="#52525B" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <!-- Card Slot Detail -->
+  <path d="M126 190H258" stroke="#3F3F46" stroke-width="3" stroke-linecap="round"/>
+  <path d="M126 222H258" stroke="#3F3F46" stroke-width="3" stroke-linecap="round"/>
+  <!-- Minimalist Metal Monogram Accent -->
+  <rect x="234" y="242" width="38" height="14" rx="4" fill="#E4E4E7"/>
+  <path d="M244 249H262" stroke="#18181B" stroke-width="2" stroke-linecap="round"/>
+</svg>
